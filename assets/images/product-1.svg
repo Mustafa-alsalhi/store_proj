@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="metal1" x1="180" y1="90" x2="420" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="24" fill="url(#bg1)"/>
+  <circle cx="300" cy="230" r="150" fill="#BFDBFE" opacity="0.45"/>
+  <!-- Headband -->
+  <path d="M175 235C175 150 230 95 300 95C370 95 425 150 425 235" stroke="#1E293B" stroke-width="22" stroke-linecap="round"/>
+  <path d="M190 215C190 148 238 108 300 108C362 108 410 148 410 215" stroke="#3B82F6" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <!-- Left Ear Cup -->
+  <rect x="145" y="210" width="52" height="115" rx="26" fill="url(#metal1)"/>
+  <rect x="182" y="220" width="22" height="95" rx="11" fill="#334155"/>
+  <circle cx="171" cy="267" r="14" stroke="#60A5FA" stroke-width="3"/>
+  <!-- Right Ear Cup -->
+  <rect x="403" y="210" width="52" height="115" rx="26" fill="url(#metal1)"/>
+  <rect x="396" y="220" width="22" height="95" rx="11" fill="#334155"/>
+  <circle cx="429" cy="267" r="14" stroke="#60A5FA" stroke-width="3"/>
+  <!-- Subtle sound waves -->
+  <path d="M250 267C265 252 265 282 250 267" stroke="#2563EB" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M350 267C335 252 335 282 350 267" stroke="#2563EB" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

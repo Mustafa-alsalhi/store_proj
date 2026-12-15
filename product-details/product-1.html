@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraSound Pro Wireless Headphones | AuraGear Store</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <!-- Unified Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="AuraGear Store Homepage">
+        <img src="../assets/icons/logo.svg" alt="AuraGear Logo" />
+        <span>AuraGear</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../products.html" class="active">Products</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-toggle-btn" data-open-cart aria-label="Open Shopping Cart">
+          <img src="../assets/icons/cart.svg" alt="" width="18" height="18" />
+          <span>Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button
+          type="button"
+          id="menu-toggle-btn"
+          class="menu-toggle-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../products.html">Products</a>
+        <span>/</span>
+        <span>AuraSound Pro Wireless Headphones</span>
+      </nav>
+
+      <div class="product-detail-grid">
+        <div class="product-detail-media">
+          <img src="../assets/images/product-1.svg" alt="AuraSound Pro Wireless Headphones" />
+        </div>
+
+        <div class="product-detail-info">
+          <span class="product-category">Audio</span>
+          <h1>AuraSound Pro Wireless Headphones</h1>
+          <div class="product-detail-price">$199.00</div>
+          <p class="product-detail-summary">
+            Engineered with hybrid active noise cancellation and custom 40mm dynamic drivers,
+            AuraSound Pro delivers crisp studio sound whether you are working, commuting, or
+            relaxing.
+          </p>
+
+          <ul class="specs-list">
+            <li><span>Connectivity</span><strong>Bluetooth 5.3 + USB-C Audio</strong></li>
+            <li><span>Battery Life</span><strong>Up to 40 Hours (ANC On)</strong></li>
+            <li><span>Driver Size</span><strong>40mm Neodymium</strong></li>
+            <li><span>Weight</span><strong>245g</strong></li>
+            <li><span>Warranty</span><strong>2 Years Official</strong></li>
+          </ul>
+
+          <div class="purchase-controls">
+            <div class="qty-input-group" aria-label="Quantity selector">
+              <button type="button" id="detail-qty-decrease" aria-label="Decrease quantity">-</button>
+              <input type="number" id="detail-qty-input" value="1" min="1" max="99" aria-label="Product quantity" />
+              <button type="button" id="detail-qty-increase" aria-label="Increase quantity">+</button>
+            </div>
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-add-to-cart="product-1"
+              data-qty-input="#detail-qty-input"
+            >
+              Add to Cart
+            </button>
+            <button type="button" class="btn btn-outline" data-open-cart>View Cart</button>
+          </div>
+
+          <div class="detail-nav-links">
+            <a href="../products.html" class="btn btn-outline btn-sm">&larr; Back to Products</a>
+            <a href="../index.html" class="btn btn-outline btn-sm">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <img src="../assets/icons/logo.svg" alt="AuraGear Logo" />
+            <span>AuraGear</span>
+          </a>
+          <p>
+            Modern workspace and personal audio essentials designed for clarity, comfort, and
+            everyday productivity.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../products.html">Products</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Featured Gear</h3>
+          <ul>
+            <li><a href="product-1.html">AuraSound Pro Headphones</a></li>
+            <li><a href="product-2.html">PulseFit S4 Smart Watch</a></li>
+            <li><a href="product-3.html">KeyCraft K87 Keyboard</a></li>
+            <li><a href="product-4.html">LuminaDesk Smart Lamp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> AuraGear Store. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="24" fill="#F5EFE8"/>
+  <circle cx="300" cy="225" r="145" fill="#E6D5C3"/>
+  <!-- V60 Cone -->
+  <polygon points="195,120 405,120 335,235 265,235" fill="#FFFFFF" stroke="#C68B59" stroke-width="6"/>
+  <path d="M235 140L275 215" stroke="#E6D5C3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 135V220" stroke="#E6D5C3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M365 140L325 215" stroke="#E6D5C3" stroke-width="4" stroke-linecap="round"/>
+  <!-- Base -->
+  <rect x="245" y="235" width="110" height="14" rx="7" fill="#2C1E18"/>
+  <!-- Glass Server -->
+  <path d="M245 249H355L380 345C382 358 371 370 357 370H243C229 370 218 358 220 345L245 249Z" fill="#FFFFFF" stroke="#4A3228" stroke-width="5"/>
+  <path d="M232 308H368L374 344C376 354 368 363 357 363H243C232 363 224 354 226 344L232 308Z" fill="#4A3228"/>
+</svg>

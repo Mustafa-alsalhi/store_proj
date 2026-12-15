@@ -1,22 +1,18 @@
-# AuraGear Store (`store_proj`)
+# LULU Roastery (`store_proj`)
 
-A responsive, frontend-only e-commerce web application built with HTML5, CSS3, and Vanilla JavaScript.
+**Specialty Coffee Roasters · Riyadh**
 
-## Features
-- **Unified Design:** Single external stylesheet (`css/style.css`) with consistent Header and Footer across all 8 pages.
-- **Shopping Cart (`js/cart.js`):** Add/remove items, adjust quantities, dynamic line subtotals, centralized `VAT_RATE` calculation, empty cart state, and `localStorage` persistence.
-- **Contact Form Validation (`js/validation.js`):** Strict client-side validation using `addEventListener`, real-time error clearing, invalid/valid field styling, character counter, and demo-mode submission feedback.
-- **Product Details:** Dedicated pages for all 4 products under `product-details/`.
+A responsive, frontend-only e-commerce website built with HTML5, CSS3, and Vanilla JavaScript for LULU Roastery in Riyadh, Saudi Arabia.
 
-## Project Structure
-- `index.html`, `about.html`, `products.html`, `contact.html`
-- `product-details/product-1.html` ... `product-4.html`
-- `css/style.css`
-- `js/main.js`, `js/cart.js`, `js/validation.js`
-- `assets/images/`, `assets/icons/`
+## Pages
+- `index.html` — Homepage (`Roasted in Riyadh, Made for Your Cup.`)
+- `about.html` — About Us (Our Story, Numbers Strip, Mission & Values, 4-stage From Farm to Cup, Who We Roast For)
+- `products.html` — Products & Services (Ethiopia Coffee Beans 55 SAR, Colombia Coffee Beans 60 SAR, V60 Dripper 75 SAR, Manual Coffee Grinder 120 SAR, Workshops)
+- `product1.html` .. `product4.html` — Individual product detail pages with specs, features, quantity selector, and related products
+- `contact.html` — Contact Us with Vanilla JS validation (including Saudi phone format)
 
 ## How to Run
-Open `index.html` directly in any modern browser, or serve the folder locally:
+Open `index.html` in any modern browser, or run:
 ```bash
 npx serve .
 ```

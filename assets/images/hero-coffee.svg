@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" fill="none">
+  <defs>
+    <linearGradient id="luluHeroBg" x1="0" y1="0" x2="700" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2C1E18"/>
+      <stop offset="100%" stop-color="#4A3228"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="480" rx="28" fill="url(#luluHeroBg)"/>
+  <circle cx="545" cy="120" r="130" fill="#C68B59" opacity="0.16"/>
+  <circle cx="150" cy="390" r="110" fill="#E6CCB2" opacity="0.1"/>
+  <!-- Steam -->
+  <path d="M295 115C285 95 310 80 300 60" stroke="#E6CCB2" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M350 110C340 88 365 72 355 52" stroke="#C68B59" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M405 115C395 95 420 80 410 60" stroke="#E6CCB2" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Pour-over Carafe & Dripper -->
+  <polygon points="275,140 425,140 375,215 325,215" fill="#FAF6F0"/>
+  <rect x="315" y="215" width="70" height="12" rx="6" fill="#C68B59"/>
+  <path d="M295 227H405L430 335C433 352 420 368 402 368H298C280 368 267 352 270 335L295 227Z" fill="#FAF6F0" opacity="0.92"/>
+  <path d="M284 295H416L425 335C427 348 417 360 403 360H297C283 360 273 348 275 335L284 295Z" fill="#4A3228"/>
+  <!-- Coffee Beans -->
+  <ellipse cx="170" cy="335" rx="22" ry="14" transform="rotate(-25 170 335)" fill="#C68B59"/>
+  <ellipse cx="215" cy="360" rx="20" ry="13" transform="rotate(15 215 360)" fill="#B07442"/>
+  <ellipse cx="520" cy="345" rx="22" ry="14" transform="rotate(20 520 345)" fill="#C68B59"/>
+  <!-- Riyadh Roastery Badge -->
+  <rect x="465" y="245" width="175" height="68" rx="14" fill="#FAF6F0"/>
+  <circle cx="498" cy="279" r="15" fill="#C68B59"/>
+  <rect x="524" y="268" width="92" height="9" rx="4.5" fill="#2C1E18"/>
+  <rect x="524" y="284" width="68" height="7" rx="3.5" fill="#6B5B53"/>
+</svg>

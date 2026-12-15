@@ -3,16 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Us | AuraGear Store</title>
+  <title>Contact Us | LULU Roastery · Riyadh</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <!-- Unified Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="AuraGear Store Homepage">
-        <img src="assets/icons/logo.svg" alt="AuraGear Logo" />
-        <span>AuraGear</span>
+      <a href="index.html" class="logo" aria-label="LULU Roastery Homepage">
+        <img src="assets/icons/logo.svg" alt="LULU Roastery Logo" />
+        <span class="logo-text">
+          <span class="logo-title">LULU Roastery</span>
+          <span class="logo-subtitle">Specialty Coffee Roasters · Riyadh</span>
+        </span>
       </a>
 
       <nav aria-label="Main Navigation">
@@ -48,38 +51,46 @@
   <main>
     <section class="page-banner">
       <div class="container">
-        <h1>Contact Us</h1>
-        <p>Have a question about our products or your order? Fill out the form below.</p>
+        <h1>Contact LULU Roastery</h1>
+        <p>Questions about our beans, brewing gear, or Riyadh workshops? Send us a message below.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container contact-grid">
         <aside class="contact-info-card">
-          <h2>Get in Touch</h2>
-          <p style="color: var(--color-text-muted);">
-            This is a frontend-only demonstration store. Submitting the form validates all fields
-            and confirms demo receipt in your browser.
+          <h2>Roastery Information</h2>
+          <p class="contact-muted">
+            Connect with LULU Roastery in Riyadh. Note: this form runs client-side validation in
+            frontend demo mode without a backend email server.
           </p>
 
           <div class="contact-info-list">
             <div class="contact-info-item">
-              <strong>Support Hours</strong>
-              <span>Sunday – Thursday, 9:00 AM – 6:00 PM</span>
+              <strong>Business Phone</strong>
+              <span>+966 50 123 4567</span>
             </div>
             <div class="contact-info-item">
-              <strong>Demo Email</strong>
-              <span>support@auragear.example</span>
+              <strong>Business Email</strong>
+              <span>hello@luluroastery.example</span>
             </div>
             <div class="contact-info-item">
-              <strong>Showroom Location</strong>
-              <span>Tech District, Building 12, Floor 3</span>
+              <strong>Business Address</strong>
+              <span>Al Olaya District, Riyadh, Saudi Arabia</span>
+            </div>
+            <div class="contact-info-item">
+              <strong>Social Media</strong>
+              <div class="social-links">
+                <a href="#instagram" class="social-link" aria-label="LULU Roastery Instagram">Instagram</a>
+                <a href="#x-twitter" class="social-link" aria-label="LULU Roastery X">X (Twitter)</a>
+                <a href="#tiktok" class="social-link" aria-label="LULU Roastery TikTok">TikTok</a>
+              </div>
             </div>
           </div>
         </aside>
 
         <div class="contact-form-card">
-          <h2>Send a Message</h2>
+          <h2>Send Us a Message</h2>
           <div id="form-feedback-banner" class="form-feedback-banner" role="alert" aria-live="polite"></div>
 
           <form id="contact-form" novalidate>
@@ -92,25 +103,43 @@
                 id="fullName"
                 name="fullName"
                 class="form-control"
-                placeholder="e.g. Sarah Ahmed"
+                placeholder="e.g. Noura Al-Mansour"
                 autocomplete="name"
+                required
               />
               <span id="fullName-error" class="error-message" aria-live="polite"></span>
             </div>
 
             <div class="form-group">
               <div class="form-label-row">
-                <label for="email">Email Address</label>
+                <label for="email">Email</label>
               </div>
               <input
                 type="email"
                 id="email"
                 name="email"
                 class="form-control"
-                placeholder="e.g. sarah@example.com"
+                placeholder="e.g. noura@example.com"
                 autocomplete="email"
+                required
               />
               <span id="email-error" class="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <div class="form-label-row">
+                <label for="phone">Phone Number (Saudi)</label>
+              </div>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-control"
+                placeholder="e.g. 05XXXXXXXX or +9665XXXXXXXX"
+                autocomplete="tel"
+                required
+              />
+              <span id="phone-error" class="error-message" aria-live="polite"></span>
             </div>
 
             <div class="form-group">
@@ -122,7 +151,8 @@
                 id="subject"
                 name="subject"
                 class="form-control"
-                placeholder="e.g. Product specification inquiry"
+                placeholder="e.g. Coffee workshop inquiry"
+                required
               />
               <span id="subject-error" class="error-message" aria-live="polite"></span>
             </div>
@@ -136,12 +166,13 @@
                 id="message"
                 name="message"
                 class="form-control"
-                placeholder="Write your message here (10 to 500 characters)..."
+                placeholder="Write your message (minimum 10 characters)..."
+                required
               ></textarea>
               <span id="message-error" class="error-message" aria-live="polite"></span>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block">Submit Message</button>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
           </form>
         </div>
       </div>
@@ -154,12 +185,15 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <img src="assets/icons/logo.svg" alt="AuraGear Logo" />
-            <span>AuraGear</span>
+            <img src="assets/icons/logo.svg" alt="LULU Roastery Logo" />
+            <span class="logo-text">
+              <span class="logo-title">LULU Roastery</span>
+              <span class="logo-subtitle">Specialty Coffee Roasters · Riyadh</span>
+            </span>
           </a>
           <p>
-            Modern workspace and personal audio essentials designed for clarity, comfort, and
-            everyday productivity.
+            Fictional specialty coffee roastery in Riyadh offering freshly roasted beans, brewing
+            equipment, manual grinders, and educational coffee workshops.
           </p>
         </div>
 
@@ -168,24 +202,24 @@
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
-            <li><a href="products.html">Products</a></li>
+            <li><a href="products.html">Products &amp; Services</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h3>Featured Gear</h3>
+          <h3>Products</h3>
           <ul>
-            <li><a href="product-details/product-1.html">AuraSound Pro Headphones</a></li>
-            <li><a href="product-details/product-2.html">PulseFit S4 Smart Watch</a></li>
-            <li><a href="product-details/product-3.html">KeyCraft K87 Keyboard</a></li>
-            <li><a href="product-details/product-4.html">LuminaDesk Smart Lamp</a></li>
+            <li><a href="product1.html">Ethiopia Coffee Beans (55 SAR)</a></li>
+            <li><a href="product2.html">Colombia Coffee Beans (60 SAR)</a></li>
+            <li><a href="product3.html">V60 Dripper (75 SAR)</a></li>
+            <li><a href="product4.html">Manual Coffee Grinder (120 SAR)</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; <span id="current-year">2026</span> AuraGear Store. All rights reserved.</p>
+        <p>&copy; <span id="current-year">2026</span> LULU Roastery · Riyadh, Saudi Arabia. All rights reserved.</p>
       </div>
     </div>
   </footer>

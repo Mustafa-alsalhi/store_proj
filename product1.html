@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethiopia Coffee Beans | LULU Roastery · Riyadh</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Unified Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="LULU Roastery Homepage">
+        <img src="assets/icons/logo.svg" alt="LULU Roastery Logo" />
+        <span class="logo-text">
+          <span class="logo-title">LULU Roastery</span>
+          <span class="logo-subtitle">Specialty Coffee Roasters · Riyadh</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-toggle-btn" data-open-cart aria-label="Open Shopping Cart">
+          <img src="assets/icons/cart.svg" alt="" width="18" height="18" />
+          <span>Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button
+          type="button"
+          id="menu-toggle-btn"
+          class="menu-toggle-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="products.html">Products</a>
+        <span>/</span>
+        <span>Ethiopia Coffee Beans</span>
+      </nav>
+
+      <div class="product-detail-grid">
+        <div class="product-detail-media">
+          <img src="assets/images/ethiopia-beans.svg" alt="Ethiopia Coffee Beans from LULU Roastery" />
+        </div>
+
+        <div class="product-detail-info">
+          <span class="product-category">Specialty Coffee Beans</span>
+          <h1>Ethiopia Coffee Beans</h1>
+          <div class="product-detail-price">55 SAR</div>
+          <p class="product-detail-summary">
+            Roasted fresh in Riyadh in small batches, our Ethiopia Coffee Beans highlight vibrant
+            floral aroma and clean fruit clarity—crafted for pour-over and filter brewing.
+          </p>
+
+          <table class="specs-table" aria-label="Coffee Specifications">
+            <tbody>
+              <tr>
+                <th scope="row">Origin</th>
+                <td>Ethiopia (Illustrative Profile)</td>
+              </tr>
+              <tr>
+                <th scope="row">Roast Level</th>
+                <td>Light-Medium Filter Roast</td>
+              </tr>
+              <tr>
+                <th scope="row">Tasting Notes</th>
+                <td>Jasmine, Citrus, Berry</td>
+              </tr>
+              <tr>
+                <th scope="row">Bag Weight</th>
+                <td>250g Whole Bean (Illustrative)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ul class="features-list">
+            <li>Roasted weekly in Riyadh for peak freshness</li>
+            <li>Recommended for V60 Dripper and manual pour-over</li>
+            <li>Resealable valve bag to preserve aroma</li>
+          </ul>
+
+          <div class="purchase-controls">
+            <div class="qty-input-group" aria-label="Quantity selector">
+              <button type="button" id="detail-qty-decrease" aria-label="Decrease quantity">-</button>
+              <input type="number" id="detail-qty-input" value="1" min="1" max="99" aria-label="Product quantity" />
+              <button type="button" id="detail-qty-increase" aria-label="Increase quantity">+</button>
+            </div>
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-add-to-cart="product-1"
+              data-qty-input="#detail-qty-input"
+            >
+              Add to Cart
+            </button>
+            <button type="button" class="btn btn-outline" data-open-cart>View Cart</button>
+          </div>
+
+          <div class="detail-nav-links">
+            <a href="products.html" class="btn btn-outline btn-sm">&larr; Back to Products</a>
+            <a href="index.html" class="btn btn-outline btn-sm">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <section class="related-section">
+        <h2>Related Products</h2>
+        <div class="related-grid">
+          <article class="product-card">
+            <a href="product2.html" class="product-card-media">
+              <img src="assets/images/colombia-beans.svg" alt="Colombia Coffee Beans" />
+            </a>
+            <div class="product-card-body">
+              <span class="product-category">Coffee Beans</span>
+              <h3 class="product-card-title"><a href="product2.html">Colombia Coffee Beans</a></h3>
+              <div class="product-card-price">60 SAR</div>
+              <a href="product2.html" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="product3.html" class="product-card-media">
+              <img src="assets/images/v60-dripper.svg" alt="V60 Dripper" />
+            </a>
+            <div class="product-card-body">
+              <span class="product-category">Equipment</span>
+              <h3 class="product-card-title"><a href="product3.html">V60 Dripper</a></h3>
+              <div class="product-card-price">75 SAR</div>
+              <a href="product3.html" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="product4.html" class="product-card-media">
+              <img src="assets/images/manual-grinder.svg" alt="Manual Coffee Grinder" />
+            </a>
+            <div class="product-card-body">
+              <span class="product-category">Grinders</span>
+              <h3 class="product-card-title"><a href="product4.html">Manual Coffee Grinder</a></h3>
+              <div class="product-card-price">120 SAR</div>
+              <a href="product4.html" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="assets/icons/logo.svg" alt="LULU Roastery Logo" />
+            <span class="logo-text">
+              <span class="logo-title">LULU Roastery</span>
+              <span class="logo-subtitle">Specialty Coffee Roasters · Riyadh</span>
+            </span>
+          </a>
+          <p>
+            Fictional specialty coffee roastery in Riyadh offering freshly roasted beans, brewing
+            equipment, manual grinders, and educational coffee workshops.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products &amp; Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="product1.html">Ethiopia Coffee Beans (55 SAR)</a></li>
+            <li><a href="product2.html">Colombia Coffee Beans (60 SAR)</a></li>
+            <li><a href="product3.html">V60 Dripper (75 SAR)</a></li>
+            <li><a href="product4.html">Manual Coffee Grinder (120 SAR)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> LULU Roastery · Riyadh, Saudi Arabia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

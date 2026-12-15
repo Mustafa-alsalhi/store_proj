@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="24" fill="#F2EAE1"/>
+  <circle cx="320" cy="210" r="145" fill="#E6CCB2" opacity="0.65"/>
+  <!-- Roaster Drum -->
+  <rect x="170" y="130" width="230" height="145" rx="24" fill="#2C1E18"/>
+  <rect x="195" y="155" width="180" height="95" rx="14" fill="#4A3228"/>
+  <circle cx="285" cy="202" r="28" fill="#C68B59"/>
+  <circle cx="285" cy="202" r="12" fill="#2C1E18"/>
+  <!-- Hopper -->
+  <polygon points="365,75 445,75 420,130 390,130" fill="#B07442"/>
+  <!-- Cooling Tray -->
+  <ellipse cx="455" cy="270" rx="75" ry="26" fill="#4A3228"/>
+  <ellipse cx="455" cy="264" rx="64" ry="18" fill="#C68B59"/>
+  <rect x="170" y="275" width="230" height="30" rx="8" fill="#1F1410"/>
+</svg>

@@ -1,58 +1,59 @@
 /**
- * AuraGear Store — Shopping Cart Module (js/cart.js)
+ * LULU Roastery — Shopping Cart Module (js/cart.js)
+ * Specialty Coffee Roasters · Riyadh
  * Handles cart state, LocalStorage persistence, quantity controls,
- * dynamic VAT calculation via centralized VAT_RATE, and UI rendering.
+ * 15% VAT calculation in SAR, and shared drawer rendering across all pages.
  */
 
 (function () {
   "use strict";
 
-  // Centralized VAT rate (adjust here to update all VAT calculations across the site)
+  // Centralized VAT rate (15% per LULU Roastery specification)
   const VAT_RATE = 0.15;
-  const STORAGE_KEY = "auragear_cart_v1";
+  const STORAGE_KEY = "lulu_roastery_cart_v1";
 
-  // Determine relative root path so assets/links work from both root and /product-details/
+  // Support both root pages and /product-details/ subfolder pages
   const basePath = window.location.pathname.includes("/product-details/") ? "../" : "";
 
-  // Centralized product catalog
+  // Approved LULU Roastery product catalog & SAR pricing
   const PRODUCTS = {
     "product-1": {
       id: "product-1",
-      name: "AuraSound Pro Wireless Headphones",
-      price: 199.0,
-      image: "assets/images/product-1.svg",
-      detailUrl: "product-details/product-1.html"
+      name: "Ethiopia Coffee Beans",
+      price: 55.0,
+      image: "assets/images/ethiopia-beans.svg",
+      detailUrl: "product1.html"
     },
     "product-2": {
       id: "product-2",
-      name: "PulseFit S4 Smart Watch",
-      price: 249.0,
-      image: "assets/images/product-2.svg",
-      detailUrl: "product-details/product-2.html"
+      name: "Colombia Coffee Beans",
+      price: 60.0,
+      image: "assets/images/colombia-beans.svg",
+      detailUrl: "product2.html"
     },
     "product-3": {
       id: "product-3",
-      name: "KeyCraft K87 Mechanical Keyboard",
-      price: 129.0,
-      image: "assets/images/product-3.svg",
-      detailUrl: "product-details/product-3.html"
+      name: "V60 Dripper",
+      price: 75.0,
+      image: "assets/images/v60-dripper.svg",
+      detailUrl: "product3.html"
     },
     "product-4": {
       id: "product-4",
-      name: "LuminaDesk Smart LED Lamp",
-      price: 79.0,
-      image: "assets/images/product-4.svg",
-      detailUrl: "product-details/product-4.html"
+      name: "Manual Coffee Grinder",
+      price: 120.0,
+      image: "assets/images/manual-grinder.svg",
+      detailUrl: "product4.html"
     }
   };
 
   /**
-   * Format a numeric value as USD currency.
+   * Format a numeric value in Saudi Riyals (SAR).
    * @param {number} amount
    * @returns {string}
    */
   function formatCurrency(amount) {
-    return "$" + amount.toFixed(2);
+    return amount.toFixed(2) + " SAR";
   }
 
   /**
@@ -94,7 +95,8 @@
   let cart = loadCart();
 
   /**
-   * Calculate total item count, subtotal, VAT, and grand total.
+   * Calculate total item count, subtotal, VAT (15%), and final total.
+   * Ensures VAT is applied once on the subtotal.
    * @param {Array<{id: string, quantity: number}>} items
    */
   function calculateTotals(items) {
@@ -200,12 +202,11 @@
   }
 
   /**
-   * Render the cart drawer UI, empty state, badge counts, and VAT totals.
+   * Render the cart drawer UI, empty state, badge counts, and SAR VAT totals.
    */
   function renderCart() {
     const totals = calculateTotals(cart);
 
-    // Update all header/page cart count badges
     document.querySelectorAll("[data-cart-count]").forEach((badge) => {
       badge.textContent = String(totals.itemCount);
     });
@@ -279,33 +280,33 @@
       <div id="cart-overlay" class="cart-overlay" aria-hidden="true"></div>
       <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Cart" aria-hidden="true">
         <div class="cart-drawer-header">
-          <h2>Shopping Cart (<span data-cart-count>0</span>)</h2>
+          <h2>Your Cart (<span data-cart-count>0</span>)</h2>
           <button type="button" id="cart-close-btn" class="cart-close-btn" aria-label="Close shopping cart">&times;</button>
         </div>
         <div class="cart-drawer-body">
           <div id="cart-empty-state" class="cart-empty-state">
             <p>Your shopping cart is currently empty.</p>
-            <a href="${basePath}products.html" class="btn btn-primary btn-sm">Browse Products</a>
+            <a href="${basePath}products.html" class="btn btn-primary btn-sm">Browse Coffee &amp; Gear</a>
           </div>
           <div id="cart-items-container" class="cart-items-list"></div>
         </div>
         <div id="cart-drawer-footer" class="cart-drawer-footer">
           <div class="cart-summary-rows">
             <div class="cart-summary-row">
-              <span>Products Subtotal</span>
-              <strong id="cart-subtotal">$0.00</strong>
+              <span>Subtotal</span>
+              <strong id="cart-subtotal">0.00 SAR</strong>
             </div>
             <div class="cart-summary-row">
-              <span id="cart-vat-label">VAT</span>
-              <strong id="cart-vat">$0.00</strong>
+              <span id="cart-vat-label">VAT (15%)</span>
+              <strong id="cart-vat">0.00 SAR</strong>
             </div>
             <div class="cart-summary-row total">
-              <span>Total (incl. VAT)</span>
-              <span id="cart-total">$0.00</span>
+              <span>Total Including VAT</span>
+              <span id="cart-total">0.00 SAR</span>
             </div>
           </div>
           <div class="cart-footer-actions">
-            <button type="button" id="cart-checkout-btn" class="btn btn-primary btn-block">Proceed to Demo Checkout</button>
+            <button type="button" id="cart-checkout-btn" class="btn btn-primary btn-block">Demo Order Summary</button>
             <button type="button" id="cart-clear-btn" class="btn btn-outline btn-sm btn-block">Clear Cart</button>
           </div>
         </div>
@@ -335,9 +336,6 @@
     }
   }
 
-  /**
-   * Initialize cart UI and bind all event listeners using addEventListener.
-   */
   function initCart() {
     mountCartDrawer();
     renderCart();
@@ -361,12 +359,11 @@
       checkoutBtn.addEventListener("click", () => {
         const totals = calculateTotals(cart);
         showToast(
-          `Demo checkout: ${totals.itemCount} item(s), Total ${formatCurrency(totals.total)} (Frontend only)`
+          `Demo order: ${totals.itemCount} item(s) — Total ${formatCurrency(totals.total)} (Frontend only)`
         );
       });
     }
 
-    // Global click delegation for Open Cart, Add to Cart, Quantity, and Remove buttons
     document.addEventListener("click", (event) => {
       const openTrigger = event.target.closest("[data-open-cart]");
       if (openTrigger) {
@@ -410,7 +407,6 @@
       }
     });
 
-    // Product detail page quantity +/- controls
     const detailDec = document.getElementById("detail-qty-decrease");
     const detailInc = document.getElementById("detail-qty-increase");
     const detailInput = document.getElementById("detail-qty-input");
@@ -436,7 +432,6 @@
       });
     }
 
-    // Close drawer with Escape key
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         closeCart();
